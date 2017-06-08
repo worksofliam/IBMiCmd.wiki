@@ -1,0 +1,11 @@
+# IBMiCmd functionality
+
+Below is a list of functionality available in IBMiCmd.
+
+* **CL command entry** - Submit CL commands
+
+* **Command bindings** - The ability to group CL commands together. Usually used to submit compiles and return back errors at the click of a button.
+
+* **Compile error listing** - After you compile an object, you are able to get a pretty compile listing right within the interface. Each error is clickable, in which it will take you to where the error is located.
+
+* **Fixed-to-free** - IBMiCmd provides functionality to convert your fixed format code to free format. (May not be one-to-one)
