@@ -12,7 +12,7 @@ IBMiCmd is a suite of ILE tools for Notepad++. It's a free plugin for Windows th
 
 * **Free**. One of the main purposes of IBMiCmd is that it's the free and open-source option. We are open to PRs too!
 
-# Getting started
+# Getting started 😎 
 
 * Look at the [functionality available](Functionality)
 * Look at the [long-term goals and functionality plans](Goals)
