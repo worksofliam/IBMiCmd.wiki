@@ -8,6 +8,8 @@ Below is a list of functionality available in IBMiCmd.
 
 * **Compile error listing** - After you compile an object, you are able to get a pretty compile listing right within the interface. Each error is clickable, in which it will take you to where the error is located.
 
+* **Source Member view** - View source members as read only
+
 * **Fixed-to-free** - IBMiCmd provides functionality to convert your fixed format code to free format. (May not be one-to-one)
 
 ![](https://cloud.githubusercontent.com/assets/3708366/26458574/8ed2d5b0-416b-11e7-8d69-033542327e13.png)
