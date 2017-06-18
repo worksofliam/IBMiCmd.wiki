@@ -1,6 +1,6 @@
 # IBMiCmd functionality
 
-Below is a list of functionality available in IBMiCmd.
+Below is a list of functionality available in IBMiCmd. All available functions in IBMiCmd can be found from within Notepad++ as well: Plugins -> IBMiCmd
 
 * **CL command entry** - Submit CL commands
 
