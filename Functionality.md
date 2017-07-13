@@ -13,5 +13,3 @@ Below is a list of functionality available in IBMiCmd. All available functions i
 * **Fixed-to-free** - IBMiCmd provides functionality to convert your fixed format code to free format. (May not be one-to-one)
 
 * **Multiple system configurations** - Setup multiple systems so can switch between them easily.
-
-![](https://cloud.githubusercontent.com/assets/3708366/26458574/8ed2d5b0-416b-11e7-8d69-033542327e13.png)
