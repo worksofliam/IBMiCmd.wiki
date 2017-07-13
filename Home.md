@@ -17,7 +17,6 @@ IBMiCmd is a suite of ILE tools for Notepad++. It's a free plugin for Windows th
 # Getting started 😎 
 
 * Look at the [functionality available](Functionality)
-* Look at the [long-term goals and functionality plans](Goals)
 * Check out some [demo videos](https://www.youtube.com/playlist?list=PLNl31cqBafCqFlLRghzBPmndbztJnqKU9)
 * See the [available releases](https://github.com/WorksOfBarry/IBMiCmd/releases) and read [how to install](Installation)
 
