@@ -12,4 +12,6 @@ Below is a list of functionality available in IBMiCmd. All available functions i
 
 * **Fixed-to-free** - IBMiCmd provides functionality to convert your fixed format code to free format. (May not be one-to-one)
 
+* **CL formatting** - Built in formatting for CL commands that go over the record length
+
 * **Multiple system configurations** - Setup multiple systems so can switch between them easily.
