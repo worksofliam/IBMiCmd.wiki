@@ -24,5 +24,6 @@ IBMiCmd is a suite of ILE tools for Notepad++. It's a free plugin for Windows th
 
 ## Prerequisites
 
+* At least .NET Framework 4.6.1 - [download the latest version here](https://www.microsoft.com/net/download/framework).
 * C, C++ and COBOL highlighting is available in Notepad++ by default. **To add free-format RPG and CL highlighting**, you will need to manually add the syntax highlighting which can be found in [this repository](https://github.com/WorksOfLiam/Notepad-RPG).
 * For an IFS listing, a plugin named NppFTP is required. It is usually shipped with Notepad++, but if you don't have it: you can find it in the plugin manager within Notepad++. The connection you setup within NppFTP is separate from the connection(s) you setup for IBMiCmd - make sure that both system connections and the same. When you have this plugin installed, you should configure a connection to the system you will develop on and also set the Transfer Mode to 'ASCII'. As of IBMiCmd 1.4, we provide the ability to open source members and also save source members. As of IBMiCmd 1.5.2, it is not possible to see a list of members.
