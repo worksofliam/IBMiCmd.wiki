@@ -15,5 +15,3 @@ Below is a list of functionality available in IBMiCmd. All available functions i
 * **CL formatting** - Built in formatting for CL commands that go over the record length
 
 * **Multiple system configurations** - Setup multiple systems so can switch between them easily.
-
-* **Display File editor** - A basic display file editor provided to make simple screens quickly - not to be used in production.
