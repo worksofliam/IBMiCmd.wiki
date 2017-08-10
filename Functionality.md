@@ -10,7 +10,7 @@ Below is a list of functionality available in IBMiCmd. All available functions i
 
 * **Source Member editing** - Browse, view and edit source members inline with all the tools available.
 
-* **Intellisense for free-format RPG.** - While our intellisense will work for fixed format, we always recommend you use the free-form.
+* **Intellisense for free-format RPG.** - While our intellisense will work for fixed format, we always recommend you use the free-form for new development.
 
 * **Fixed-to-free** - IBMiCmd provides functionality to convert your fixed format code to free format. (May not be one-to-one)
 
