@@ -8,7 +8,7 @@ Below is a list of functionality available in IBMiCmd. All available functions i
 
 * **Compile error listing** - After you compile an object, you are able to get a pretty compile listing right within the interface. Each error is clickable, in which it will take you to where the error is located. [Learn more here](https://github.com/WorksOfBarry/IBMiCmd/wiki/Error-Listing).
 
-* **Source Member editing** - Browse, view and edit source members inline with all the tools available.
+* **Source Member editing** - Browse, view and edit source members inline with all the tools available. [Learn more here](https://github.com/WorksOfBarry/IBMiCmd/wiki/Source-Member-editing).
 
 * **Intellisense for free-format RPG.** - While our intellisense will work for fixed format, we always recommend you use the free-form for new development.
 
