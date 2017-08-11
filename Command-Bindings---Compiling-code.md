@@ -17,8 +17,9 @@ A bind can execute any system command you would like. `ERRORS` is a command used
 
 ## Variables
 
-The values in the `%` (Percent) symbols are variables. These are the available variables:
+Binding also provides the ability to use 'variables'. Variables allow you make generic bindings, like a single binding to compile a program. These are the available bindings:
 
+##### Generic bindings
 `%curlib%` - current library
 `%user%` - current user
 `%host%` - current system
