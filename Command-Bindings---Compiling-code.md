@@ -24,7 +24,7 @@ ERRORS MYLIBRARY %file%
 
 ## Variables
 
-Binding also provides the ability to use 'variables'. Variables allow you make generic bindings, like a single binding to compile a program. These are the available bindings:
+Binding also provides the ability to use 'variables'. Variables allow you make generic bindings, like a single binding to compile a program. These are the available bindings (always lowercase):
 
 ##### Generic bindings
 `%curlib%` - current library
