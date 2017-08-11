@@ -1,4 +1,4 @@
-With a bind, you can execute a compile command and then return errors for the compile. When you create a new configuration, there should be some predefined bindings for you.
+With a bind, you can execute a compile command and then return errors for the compile. When you create a new configuration, there should be some predefined bindings for you. To run a command binding, double click on the binding with your pointer.
 
 ## Errors
 
