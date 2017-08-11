@@ -27,9 +27,9 @@ ERRORS MYLIBRARY %file%
 Binding also provides the ability to use 'variables'. Variables allow you make generic bindings, like a single binding to compile a program. These are the available bindings (always lowercase):
 
 ##### Generic bindings
-`%curlib%` - current library
-`%user%` - current user
-`%host%` - current system
+* `%curlib%` - current library
+* `%user%` - current user
+* `%host%` - current system
 
 ##### Values that work when a source member tab is open
 * `%openlib%` - source member's library - when compiling source members
