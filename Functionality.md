@@ -2,7 +2,7 @@
 
 Below is a list of functionality available in IBMiCmd. All available functions in IBMiCmd can be found from within Notepad++ as well: Plugins -> IBMiCmd
 
-* **CL command entry** - Submit CL commands
+* **CL command entry** - Submit CL commands. [Learn more here](https://github.com/WorksOfBarry/IBMiCmd/wiki/Command-Entry).
 
 * **Command bindings** - The ability to group CL commands together. Usually used to submit compiles and return back errors at the click of a button. [Learn more here](https://github.com/WorksOfBarry/IBMiCmd/wiki/Command-Bindings---Compiling-code).
 
