@@ -13,7 +13,14 @@ CRTBNDRPG PGM(%openlib%/%openmbr%) SRCFILE(%openlib%/%openspf%) OPTION(*EVENTF) 
 ERRORS %openlib% %openmbr%
 ```
 
-A bind can execute any system command you would like. `ERRORS` is a command used by IBMiCmd to return the error listing for a certain object.
+A bind can execute any system command you would like. `ERRORS` is a command used by IBMiCmd to return the error listing for a certain object. For the errors to show up, you must have the Error Listing window open already.
+
+```
+ERRORS LIB OBJ
+ERRORS MYLIBRARY MYPROGRAM
+ERRORS %openlib% %openmbr%
+ERRORS MYLIBRARY %file%
+```
 
 ## Variables
 
